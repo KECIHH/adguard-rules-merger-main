@@ -1,6 +1,6 @@
 ! Optimized AdGuard rules
-! Generated at: 2026-12-12 23:22:41
-! Original rules: 462,693
+! Generated at: 2026-12-13 22:10:21
+! Original rules: 462,817
 ! Optimized rules: 150,000
 ! Reduction ratio: 67.6%
 !
@@ -6613,7 +6613,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||01132.com^
 ||0114.org^
 ||01152.com^
-||011567.com^
 ||01168nl.com^
 ||01183.com^
 ||0118888.com^
@@ -7465,6 +7464,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||08509.com^
 ||08515.com^
 ||0851rc.net^
+||0855k.com^
 ||0855ss.com^
 ||08565.com^
 ||08587.com^
@@ -7482,6 +7482,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||087tqb.cn^
 ||088021.com^
 ||0880559526.com^
+||088061.com^
 ||088076.com^
 ||08822.com^
 ||08874.com^
@@ -8237,7 +8238,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||10acne.com^
 ||10acrefarms.com^
 ||10answers.net^
-||10b68222ab.com^
 ||10bbb.com^
 ||10beast.com^
 ||10bestlists.com^
@@ -9353,6 +9353,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||180xpjdc.net^
 ||18158509791.com^
 ||1816460cba.com^
+||18188w.cc^
 ||181926.com^
 ||181m2fscr.de^
 ||182608.com^
@@ -9708,7 +9709,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||1h90ydceq.com^
 ||1haows.cn^
 ||1hcgomshd.com^
-||1hdrf.com^
 ||1hhwyb4vl.com^
 ||1hkhec0jk0.com^
 ||1hkmr7jb0.de^
@@ -9872,7 +9872,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||1serial.tv^
 ||1sexe1.free.fr^
 ||1sh.co^
-||1shot-club.com^
 ||1smart.nu^
 ||1sms.de^
 ||1snsc.sk^
@@ -10056,6 +10055,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||2012dvd.com^
 ||2012indyinfo.com^
 ||2012thebook.com^
+||2012twit.com^
 ||20150930.cf^
 ||2015sacnas.org^
 ||2016.bkill.net^
@@ -10902,7 +10902,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||336dh.com^
 ||337x.to^
 ||3388pjdc.com^
-||3388vn.com^
 ||338kbet.com^
 ||339.cn^
 ||3393.com^
@@ -11044,6 +11043,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||365win.info^
 ||365yigou.cn^
 ||366388.vip^
+||36756d7079.com^
 ||367p.com^
 ||367tv.com^
 ||368069.com^
@@ -12030,6 +12030,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||52jar.top^
 ||52jiao.cn^
 ||52kmh.com^
+||52kmk.com^
 ||52kuwang.cn^
 ||52linglei.com^
 ||52m.xde6.net^
@@ -12128,9 +12129,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||5678uc.com^
 ||5678vn.com^
 ||567bets10.com^
-||567hh.co^
 ||567live.app^
-||567vip.xyz^
 ||5689285.com^
 ||56ad42c3a8.com^
 ||56bfc388bf12.com^
@@ -12624,7 +12623,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||696bet.com^
 ||697355.com^
 ||69b31e7623.com^
-||69bf22a94d.com^
 ||69e7.fun^
 ||69er.de^
 ||69fuqi4.com^
@@ -12872,6 +12870,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||735pwa.com^
 ||736268.click^
 ||73660f6efb.com^
+||73a626f3d3.com^
 ||73bd2c03.org^
 ||73e3c9d09d.com^
 ||73ea13c4fa.com^
@@ -13074,7 +13073,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||7a9m8uas28.com^
 ||7abb9702c4.com^
 ||7abdc2aae1.com^
-||7ac8e.com^
 ||7adpower.com^
 ||7alati.com^
 ||7amz.com^
@@ -13910,7 +13908,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||999aa666bb.com^
 ||999aae0fa7.com^
 ||999aaq.com^
-||999b07a5b0.com^
 ||999d.com^
 ||999gg.net^
 ||999math.com^
@@ -14029,7 +14026,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||9h3s1ew2qn.com^
 ||9h4lchgwh.com^
 ||9hito.com^
-||9i403fw-dq.shop^
 ||9i5x05ovp7.com^
 ||9ics.cn^
 ||9ipin.cn^
@@ -15448,6 +15444,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aaimac.com^
 ||aainfligjt.com^
 ||aainfo.anz.co.nz^
+||aainri.org^
 ||aaktao.entel.cl^
 ||aalbgrdodi.com^
 ||aalslorien.click^
@@ -16007,7 +16004,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||acceptguide.com^
 ||acceptrade.com^
 ||accermeleb.casa^
-||acces-compte.fr^
 ||acces-server.xyz^
 ||accesdgfip.fr^
 ||access.ipro.net^
@@ -16168,7 +16164,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aclassstore.com^
 ||aclhs.de^
 ||aclickads.com^
-||aclicktds.org^
 ||aclimoges.fr^
 ||aclktrkr.com^
 ||aclokcbpoa.in^
@@ -16497,7 +16492,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.163.com^
 ||ad.16kxs.com^
 ||ad.1hedge.com^
-||ad.1hil.ru^
 ||ad.1movies.tv^
 ||ad.20six.fr^
 ||ad.24h.com.vn^
@@ -16511,7 +16505,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.52av.one^
 ||ad.71i.de^
 ||ad.777743.xyz^
-||ad.77livead.com^
+||ad.800801.xyz^
 ||ad.886644.com^
 ||ad.90829637.xyz^
 ||ad.980x.com^
@@ -16534,6 +16528,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.adjw.co.kr^
 ||ad.admin.news^
 ||ad.admine.co.kr^
+||ad.adpeyk.com^
 ||ad.ads-ing.de^
 ||ad.adserverst.com^
 ||ad.adsi.services^
@@ -16565,6 +16560,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.apl432.me^
 ||ad.apl438.me^
 ||ad.apl444.me^
+||ad.apl45.xyz^
 ||ad.apl469.me^
 ||ad.apl603.online^
 ||ad.apl606.online^
@@ -16830,6 +16826,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.infoseek.com^
 ||ad.inhaabit.com^
 ||ad.inmsk.net^
+||ad.innet.id^
 ||ad.ino.online^
 ||ad.inshot.dev^
 ||ad.inston.ltd^
@@ -17131,6 +17128,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ad.video-mech.ru^
 ||ad.vider.pl^
 ||ad.vidver.to^
+||ad.viet.date^
 ||ad.vietbao.vn^
 ||ad.viewus.co.kr^
 ||ad.vkool.net^
@@ -17659,7 +17657,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||adclear.net^
 ||adclerks.com^
 ||adclick.com^
-||adclick.de^
 ||adclick.g.doubleclick.net^
 ||adclick.lt^
 ||adclick.pk^
@@ -17815,6 +17812,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||adentify.com^
 ||adenza.dev^
 ||adeprimo.se^
+||adeptmind.ai^
 ||adeptstorey.com^
 ||adeqmedia.com^
 ||ader.mobi^
@@ -18016,6 +18014,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||adiiix.com^
 ||adikteev.com^
 ||adimage.blm.net^
+||adimage.media^
 ||adimages.go.com^
 ||adimages.mp3.com^
 ||adimg.163.com^
@@ -18287,6 +18286,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||admeasures.com^
 ||admedia.com^
 ||admedia.ro^
+||admediacore.com^
 ||admediasales.com^
 ||admediatex.net^
 ||admediator.ru^
@@ -18330,6 +18330,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||adming.net^
 ||adminicesm.life^
 ||admins.ws^
+||adminservq.com^
 ||adminshop.com^
 ||admiral.help^
 ||admiral.network^
@@ -18827,6 +18828,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ads-tracking.com^
 ||ads-union.jd.com^
 ||ads-vungle.com^
+||ads.01film.cc^
 ||ads.021.ha.rs^
 ||ads.021.rs^
 ||ads.1000seen.de^
@@ -19392,6 +19394,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ads.livetv932.me^
 ||ads.livetv933.me^
 ||ads.livetv934.me^
+||ads.livetv937.me^
 ||ads.lll5.ir^
 ||ads.lmfm.ie^
 ||ads.lmmob.com^
@@ -19550,7 +19553,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ads.pixiq.com^
 ||ads.planet.nl^
 ||ads.playboy.com^
-||ads.playtab.fun^
 ||ads.plex.tv^
 ||ads.plusinfo.mk^
 ||ads.pneusnews.it^
@@ -19735,6 +19737,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ads.theaevon.com^
 ||ads.theblank.net^
 ||ads.thecable.ng^
+||ads.therman.eu^
 ||ads.thestar.com^
 ||ads.thesun.co.uk^
 ||ads.thesun.ie^
@@ -19858,6 +19861,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ads.wikia.nocookie.net^
 ||ads.wisimi.de^
 ||ads.wmt.digital^
+||ads.wordlez.com^
 ||ads.worki.sk^
 ||ads.wortise.com^
 ||ads.wowhead.com^
@@ -20248,6 +20252,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||adserver.co.il^
 ||adserver.com^
 ||adserver.commerce-mediabuying.com^
+||adserver.connatix.com^
 ||adserver.corusradionetwork.com^
 ||adserver.creative-asia.com^
 ||adserver.creativeinspire.com^
@@ -22299,9 +22304,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ahnlabad.com^
 ||ahnmarine.com^
 ||aholtashler.com^
-||ahor-ai.com^
-||ahor-ro.net^
-||ahor.net^
 ||ahoradadr.com^
 ||ahorranitid.com^
 ||ahorranitid.net^
@@ -22382,12 +22384,12 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aiamiam.com^
 ||aiamiiam.com^
 ||aiapp-pl-pro.com^
+||aiappchde.com^
 ||aibangzs.com^
 ||aibantian.cn^
 ||aibeautia1.jp^
 ||aibici.com^
 ||aibigdatausa.com^
-||aibot.gov.gr^
 ||aibroker-ai.net^
 ||aibsgc.com^
 ||aica.co.jp^
@@ -22564,6 +22566,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||airdropalert.co^
 ||airdropalert.com^
 ||airebus.fr^
+||aireencurl.com^
 ||airersalkyls.cfd^
 ||airfiles.net^
 ||airfind.com^
@@ -23086,6 +23089,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||alblux.com^
 ||albonsa.com^
 ||albss.com^
+||album.click^
 ||albuni-24.de^
 ||albuteroli.com^
 ||albwork.com^
@@ -23240,6 +23244,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aliasfoot.com^
 ||aliasscoop.com^
 ||alib.nine.com.au^
+||alibabashop.fr^
 ||alibabaslots.com^
 ||alibisboast.com^
 ||alice20.free.fr^
@@ -23640,7 +23645,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||alternativas.ru^
 ||altero.gr^
 ||alterspin-fr.fr^
-||alteumai.com^
 ||altexplorer.info^
 ||altheagroupe.fr^
 ||althz.com^
@@ -23934,7 +23938,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||amkleidung.com^
 ||amktcojkef.com^
 ||amlindred.com^
-||ammdx.com^
 ||ammemcliqu.store^
 ||ammkaqpak.in^
 ||ammmkoaxz.com^
@@ -24326,7 +24329,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics-api.casaideas.cl^
 ||analytics-api.casaideas.com.bo^
 ||analytics-api.casaideas.com.pe^
-||analytics-api.cloudinary.com^
 ||analytics-api.comic-rush.com^
 ||analytics-api.comiccrusher.com^
 ||analytics-api.crowncoinscasino.com^
@@ -25573,6 +25575,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.appish.app^
 ||analytics.appload.dev^
 ||analytics.applycreatures.com^
+||analytics.appmerc.com^
 ||analytics.apprentio.de^
 ||analytics.apps.bookingsync.com^
 ||analytics.apps.com.tr^
@@ -25817,6 +25820,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.bajkizadarmo.pl^
 ||analytics.bakeo.de^
 ||analytics.bakts.com^
+||analytics.balancehistamin.de^
 ||analytics.balcaodealuguel.com.br^
 ||analytics.baliusuperapp.xyz^
 ||analytics.balmac.ch^
@@ -26745,6 +26749,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.coscience.nl^
 ||analytics.cosclt.com^
 ||analytics.cosine.club^
+||analytics.cosme.net.tw^
 ||analytics.cosmicnz.co.nz^
 ||analytics.cosmicstack.org^
 ||analytics.cosmonova.net^
@@ -27320,6 +27325,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.eastcentral.edu^
 ||analytics.eastmidlandsairport.com^
 ||analytics.easy-decision.org^
+||analytics.easy-path.org^
 ||analytics.easy-training.de^
 ||analytics.easy.jobs^
 ||analytics.easyagile.zone^
@@ -27367,6 +27373,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.edmentum.com^
 ||analytics.edoop.de^
 ||analytics.edubreak.de^
+||analytics.educa-portal.de^
 ||analytics.educlub.com.br^
 ||analytics.edumoov.com^
 ||analytics.edurino.com^
@@ -27383,6 +27390,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.efortuna.pl^
 ||analytics.efs-ag.services^
 ||analytics.efset.org^
+||analytics.ega-archive.org^
 ||analytics.egdata.app^
 ||analytics.egernsund.com^
 ||analytics.egernsund.de^
@@ -27769,7 +27777,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.fiquipedia.es^
 ||analytics.firefly-iii.org^
 ||analytics.firespring.com^
-||analytics.firmuse.fr^
 ||analytics.firstaidbeauty.com^
 ||analytics.firstanswer.ai^
 ||analytics.firstbankcard.com^
@@ -28744,6 +28751,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.infosyspublicservices.ca^
 ||analytics.infosyspublicservices.com^
 ||analytics.infra.arv-live.de^
+||analytics.infra.corposostenibile.net^
 ||analytics.infraloods.nl^
 ||analytics.infralovers.cloud^
 ||analytics.infrapod.nl^
@@ -29466,7 +29474,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.liguriadigitale.it^
 ||analytics.liine.com^
 ||analytics.likefont.com^
-||analytics.likovo.de^
 ||analytics.lillydigitalmedia.com^
 ||analytics.limaeduarteimoveis.com^
 ||analytics.limburgsmuseum.nl^
@@ -29475,7 +29482,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.lindenfield.de^
 ||analytics.linea.studio^
 ||analytics.lineagrafica.es^
-||analytics.lineazeta.it^
 ||analytics.lingor.fr^
 ||analytics.lingyi.systems^
 ||analytics.linkgua-semantic.com^
@@ -31109,7 +31115,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.playdora.org^
 ||analytics.playerscouncil.org^
 ||analytics.playgama.com^
-||analytics.playit-online.de^
 ||analytics.playplay.com^
 ||analytics.playplayground.com^
 ||analytics.playsuper.club^
@@ -31528,7 +31533,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.reflex.cz^
 ||analytics.refunder.com^
 ||analytics.refurbed.at^
-||analytics.refurbed.be^
 ||analytics.refurbed.ch^
 ||analytics.refurbed.com^
 ||analytics.refurbed.cz^
@@ -31612,6 +31616,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.revitalash.com^
 ||analytics.revive.digital^
 ||analytics.revolutionrace.at^
+||analytics.revolutionrace.ca^
 ||analytics.revolutionrace.ch^
 ||analytics.revolutionrace.com^
 ||analytics.revolutionrace.de^
@@ -32170,6 +32175,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.smartvote.ch^
 ||analytics.smartwp.com^
 ||analytics.smatis.fr^
+||analytics.smedex.com^
 ||analytics.smhi.se^
 ||analytics.smmp.de^
 ||analytics.smn.codes^
@@ -32422,6 +32428,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.streikwarner.de^
 ||analytics.stressmottagningen.se^
 ||analytics.stromligning.dk^
+||analytics.strongbox.fi^
 ||analytics.strongerlabel.com^
 ||analytics.stroyco.eu^
 ||analytics.strybo.mil.gov.ua^
@@ -32627,6 +32634,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.tech-review.de^
 ||analytics.tech4learning.com^
 ||analytics.techbra.in^
+||analytics.techcompare.app^
 ||analytics.techcompenso.com^
 ||analytics.techdivision.com^
 ||analytics.techem.com^
@@ -33346,6 +33354,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.visionias.in^
 ||analytics.visionmedia.io^
 ||analytics.visitandorra.com^
+||analytics.visitqatar.com^
 ||analytics.visitseoul.net^
 ||analytics.visitstockholm.com^
 ||analytics.visorando.com^
@@ -33537,6 +33546,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.wemomachines.com^
 ||analytics.wendoverds.org.uk^
 ||analytics.wendovertrust.org^
+||analytics.wensity.com^
 ||analytics.wentocon.de^
 ||analytics.weply.chat^
 ||analytics.wera.de^
@@ -33751,6 +33761,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||analytics.xwm.app^
 ||analytics.xxbok8.com^
 ||analytics.xxcontent.cfd^
+||analytics.xxcontent.lol^
 ||analytics.xxxl.gr^
 ||analytics.xyzmedia.net^
 ||analytics.yagot.me^
@@ -34491,6 +34502,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ants-gov.fr^
 ||ants.land^
 ||ants.vn^
+||antsyunboned.com^
 ||antventure.com^
 ||antvoice.com^
 ||antwort.hager.de^
@@ -34689,6 +34701,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||apf-wps.com.cn^
 ||apfelzwerg.com^
 ||apfobmfr.cn^
+||apfsjhnfht.com^
 ||apglinks.net^
 ||apgxj.xyz^
 ||aphacicfable.com^
@@ -35155,6 +35168,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aplschuhe.at^
 ||aplusproshop.com^
 ||apm-fe.rnote.com^
+||apm-lb.utair.io^
 ||apm.arabam.com^
 ||apm.aws.yle.fi^
 ||apm.bama.ir^
@@ -35271,6 +35285,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||app-test.mogo.ca^
 ||app-tracking.hlogo.de^
 ||app-valley.vip^
+||app-ventoy.com^
 ||app-wpsh.cn^
 ||app.1112.com^
 ||app.12thman.com^
@@ -35692,6 +35707,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||appcast.io^
 ||appcent.vn^
 ||appcfg.v.qq.com^
+||appcleaner.pro^
 ||appclick.co^
 ||appclick.net^
 ||appclicking.com^
@@ -35959,7 +35975,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aqfzufahshuk.in^
 ||aqhz.xyz^
 ||aqianniao.com^
-||aqibjaved.dev^
 ||aqilk66444a.xyz^
 ||aqkdmicibfav.in^
 ||aqkkoalfpz.com^
@@ -36166,7 +36181,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aresbo.com^
 ||aresboot.xyz^
 ||aresgalaxy.es^
-||aresultra.com^
 ||aresweb.fr^
 ||aretteauxil.qpon^
 ||arettoshoes.fr^
@@ -36183,7 +36197,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||arglesfacc.casa^
 ||arglesmtn.com^
 ||argo.svcmot.com^
-||argocts.com^
 ||argon-client.com^
 ||argonfiles.com^
 ||argosvoucher.net^
@@ -36945,6 +36958,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||atableofcup.com^
 ||atacosmetic.com^
 ||atad.gofokus.com^
+||ataec.com^
 ||ataelectric.in^
 ||atakamul.com^
 ||atala-apw.com^
@@ -37152,6 +37166,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||attjpvvc.shop^
 ||attn.tv^
 ||attntags.com^
+||attozgqfafig.in^
 ||attr-2p.com^
 ||attr.adfixus.com^
 ||attracta.com^
@@ -37362,7 +37377,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||aurevion-es.live^
 ||aurevion-fnc.com^
 ||aurevok.shop^
-||aurex-ai.org^
 ||aurexrelhox.live^
 ||aurirbensel.cfd^
 ||aurixsystem.net^
@@ -37381,7 +37395,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||auroraveil.bid^
 ||auroraviolet.biz^
 ||aurorra.net^
-||aurraboys.org^
 ||aurudium.com^
 ||aurum.foundation^
 ||aurum.tirto.id^
@@ -37832,7 +37845,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||awsppusptp.shop^
 ||awstats.cloud^
 ||awstrack.me^
-||awstzxv.bond^
 ||awsurveys.com^
 ||awsync.yandex.ru^
 ||awtjudztob.in^
@@ -38155,7 +38167,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||azuvwa.ceps.io^
 ||azveac.pearl.ch^
 ||azwbheoqk.in^
-||azwtalfaz.com^
 ||azxaxh.eleven.ru^
 ||azxrtra.bond^
 ||azzncoswof.com^
@@ -38555,7 +38566,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||baddiehub.org^
 ||baddiehud.com^
 ||baddieshub.xyz^
-||badduschkopf.com^
 ||bademodeneu.com^
 ||badge.facebook.com^
 ||badgeboat.com^
@@ -38700,6 +38710,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||balconypeer.com^
 ||balderalrune.com^
 ||baldscatkins.com^
+||balenaetcher.de^
 ||balentry.net^
 ||balerdoits.com^
 ||baletingo.com^
@@ -38986,7 +38997,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bapeparisshop.fr^
 ||bapoder.com^
 ||bappaads.com^
-||bapq9.com^
 ||baptisteyoga.com^
 ||baqend.com^
 ||baqydyo.com^
@@ -39654,6 +39664,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||beacon.auraplayer.website^
 ||beacon.automotivepro.co^
 ||beacon.beyondpricing.com^
+||beacon.biblio.org^
 ||beacon.carfax.com^
 ||beacon.cdn.cd.de^
 ||beacon.cdn.qq.com.cdn.dnsv1.com^
@@ -39983,7 +39994,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||beef-casino.fr^
 ||beefcasino-fr.fr^
 ||beeglivesex.com^
-||beegroup.pro^
 ||beeishwrap.com^
 ||beeiz.com^
 ||beeketing.com^
@@ -40034,6 +40044,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||begin2search.com^
 ||beginns.com^
 ||beginshello.com^
+||begiron.com^
 ||begluctahua.com^
 ||bego88.com^
 ||begolbatan.com^
@@ -40631,6 +40642,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||betify-app.fr^
 ||betify-apps.fr^
 ||betify-bonus.fr^
+||betify-fra.paris^
 ||betify-france.fr^
 ||betify-game.fr^
 ||betify-games.fr^
@@ -40747,6 +40759,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||betpanda.fr^
 ||betpandacas.fr^
 ||betpandafr.fr^
+||betparibu210.com^
 ||betpartners.it^
 ||betpassion.fr^
 ||betphoenix.fr^
@@ -40994,7 +41007,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bgmedia.online^
 ||bgn.gg^
 ||bgore.xyz^
-||bgp-ng.biz^
 ||bgp.one^
 ||bgp01.icu^
 ||bgp01.sbs^
@@ -41296,7 +41308,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||biddingx.com^
 ||bidease.com^
 ||bidefi.net^
-||bidencash.cc^
 ||bidence.com^
 ||bidence.net^
 ||bideo-blog.com^
@@ -41424,7 +41435,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||biggeorge.com^
 ||biggerbling.com^
 ||biggerluck.com^
-||biggerz-site.fr^
 ||biggerz1.fr^
 ||biggg-casino.fr^
 ||bigggcasino.fr^
@@ -41869,7 +41879,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bitgrokapp.com^
 ||bither.one^
 ||bithow.com^
-||biti-codes.io^
 ||biticodes.com^
 ||biticonsbank.com^
 ||bitiiy.com^
@@ -42022,7 +42031,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bjcathay.com^
 ||bjdenon.com^
 ||bjdy123.com^
-||bjeai.com^
 ||bjedpt.com^
 ||bjfsk.xyz^
 ||bjgztt.com^
@@ -42055,7 +42063,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bjvvqu.cn^
 ||bjwnxpebbho.com^
 ||bjxiaohua.com^
-||bjxqd.com^
 ||bjxtdqy.com^
 ||bjycsb.com^
 ||bjyigeng.com^
@@ -42211,6 +42218,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ble-whatsapp.com^
 ||ble7orbnz.com^
 ||bleachbit.com^
+||bleachbit.de^
 ||bleachbubble.com^
 ||bleatedgeek.com^
 ||bleaterpolys.com^
@@ -42309,6 +42317,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||blockaid.xyz^
 ||blockbet.fr^
 ||blockbreaker.io^
+||blockcdn.cloud^
 ||blockchain1.fr^
 ||blockchaintop.nl^
 ||blockchainvc.net^
@@ -42691,7 +42700,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bn10strk.com^
 ||bn5x.net^
 ||bna-whatsapp.com^
-||bnb-app.org^
 ||bnb-stake.com^
 ||bnb-whatsapp.com^
 ||bnb2.top^
@@ -42756,7 +42764,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bnnfvd.xyz^
 ||bno-whatsapp.com^
 ||bnobmgl.icu^
-||bnp-france.fr^
 ||bnp-otc.com^
 ||bnp-whatsapp.com^
 ||bnp3.com^
@@ -42875,7 +42882,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bodyscanfit.com^
 ||boe-whatsapp.com^
 ||boeinq.co^
-||boekerrabatt.com^
 ||boergluneki.com^
 ||boerse.today^
 ||boewgph.icu^
@@ -42907,6 +42913,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bohnenfreude.de^
 ||boho-and-chic.de^
 ||bohobike.shop^
+||bohofusing.click^
 ||bohoppouzel.info^
 ||bohubrihi.com^
 ||boi-whatsapp.com^
@@ -43230,7 +43237,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bosch-bj.com^
 ||bosctrl32.com^
 ||bose-at.com^
-||bose-fr.fr^
 ||bose.com.de^
 ||boseap.online^
 ||boseaustria.com^
@@ -43443,7 +43449,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bpiofficial.cc^
 ||bpirawd.com^
 ||bpl.kr^
-||bplaynetwork.com^
 ||bplor.laars.com^
 ||bpmonline.com^
 ||bpo-partners.com^
@@ -43477,7 +43482,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bquoheminqrp.com^
 ||bquzirmz.shop^
 ||bqwffrjiyel.com^
-||br-icloud.com.br^
 ||br-metrics.sussybaka.org^
 ||br-rx.atatus.com^
 ||br-uk-push.pod-1bb695-87729.metrics-stage.sussybaka.org^
@@ -43522,6 +43526,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||brafsc.top^
 ||bragasstroth.cfd^
 ||brahmavadini.net^
+||brahmsswarm.cfd^
 ||brahroahxht.in^
 ||braidhallway.com^
 ||brain-base.de^
@@ -43736,8 +43741,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||brennkiste.de^
 ||brenoval-au.com^
 ||brenoval-au.net^
-||brenovalt.live^
-||brenovalt.pro^
 ||brenovia.top^
 ||brentor.pro^
 ||brenuingerde.com^
@@ -43751,7 +43754,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||brevandolius.com^
 ||brevani.de^
 ||brevardmusic.com^
-||brevaskor-de.net^
 ||breville.vip^
 ||brevillesale.com^
 ||brevio.pl^
@@ -43853,6 +43855,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||brilns.com^
 ||brimfulculti.cfd^
 ||brimlune.digital^
+||brinerix.net^
 ||bringads.com^
 ||bringatailer.com^
 ||bringlrecl.cyou^
@@ -43995,7 +43998,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||browserr.top^
 ||browsers-360.com^
 ||browsers.support^
-||browserwise.com^
 ||browsfried.com^
 ||browsiprod.com^
 ||browy.shop^
@@ -44543,6 +44545,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||buradakimvar.com^
 ||buram.xyz^
 ||burancasino.fr^
+||buraninox.com^
 ||burantawnily.com^
 ||buranwattle.com^
 ||burblycatted.com^
@@ -44666,6 +44669,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||buy.tinypass.com^
 ||buy404s.com^
 ||buyaccs.com^
+||buyanyglove.com^
 ||buycentraladv.it^
 ||buydubuy.com^
 ||buyeasy.by^
@@ -44995,7 +44999,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||bzcjy.cn^
 ||bzclk.baidu.com^
 ||bzdskf8trk.com^
-||bzehilwijjf.in^
 ||bzgmcqqfxd.com^
 ||bzhn9y.icu^
 ||bzhualin.com^
@@ -45309,6 +45312,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||c1.outster.com^
 ||c1.prmonline.ru^
 ||c1.thecounter.de^
+||c1234.icu^
 ||c1313.f28014.cn^
 ||c166fuy29o.com^
 ||c16cp358.com^
@@ -45766,8 +45770,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||camphish.com^
 ||campingkuche.de^
 ||campinglagea.com^
-||campingmobel.com^
-||campingneu.com^
 ||campingpas.de^
 ||campjet.space^
 ||camplacecash.com^
@@ -46431,6 +46433,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||casino-tower.fr^
 ||casino-v.site^
 ||casino-vale.fr^
+||casino-wildzy.fr^
 ||casino-winner.fr^
 ||casino-wonaco.fr^
 ||casino-x-now.ru^
@@ -46729,7 +46732,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||catwrite.com^
 ||catxp.co.uk^
 ||caudalenceai.com^
-||caudalie-fr.fr^
 ||caudaliefr.fr^
 ||caudalique.store^
 ||caudevip.com^
@@ -47002,7 +47004,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ccnshks.in^
 ||cconnected.com^
 ||ccopyright.org^
-||ccorriere.it^
 ||ccovid.com^
 ||ccoyaballots.com^
 ||ccpa.sp-prod.net^
@@ -47761,13 +47762,13 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||certyfyplyl.fr^
 ||ceruchina.com^
 ||cerulevane.net^
+||ceruos.click^
 ||cervaluxe.com^
 ||cervelenif.casa^
 ||cervell.io^
 ||cervera.help^
 ||cervix-ia-83.net^
 ||cervix-ia83.net^
-||cervix-ia83.pro^
 ||cervuno.shop^
 ||cervus-bike.de^
 ||ceryldelaine.com^
@@ -48545,6 +48546,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||chuzushijian.cn^
 ||chvfszwf.mp.dk^
 ||chwanakaro.com^
+||chwftlzmjkw.com^
 ||chwyt1hzb.com^
 ||chxfqemkekb.com^
 ||chxskfar.shop^
@@ -48631,7 +48633,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cil.isotope.com^
 ||cildeo.com^
 ||cileni.seznam.cz^
-||cilginmutfak.com^
 ||ciliarybact.cyou^
 ||ciliarycetus.com^
 ||cilidaquan.pw^
@@ -48809,7 +48810,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cjgjxfac.shop^
 ||cjhq.baidu.cn^
 ||cjhq.baidu.com^
-||cjifbsbvix.org^
 ||cjjebabcd.com^
 ||cjlog.com^
 ||cjlph.com^
@@ -49210,6 +49210,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||clickcertain.com^
 ||clickclick.com^
 ||clickclick.net^
+||clickclkag.com^
 ||clickco.net^
 ||clickcoin.com^
 ||clickdaly.com^
@@ -49600,7 +49601,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cloudcoins.co^
 ||cloudcovely.pro^
 ||cloudcrown.com^
-||cloude.ai^
 ||cloudfam-analytics.anshubhardwaj966.workers.dev^
 ||cloudfenceai.com^
 ||cloudfilt.com^
@@ -49659,6 +49659,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||clownstrike.co^
 ||clozenglenor.com^
 ||clozer.io^
+||clpl-analytics-prod.s3.ap-southeast-1.amazonaws.com^
 ||clpls.net^
 ||clprr.com^
 ||clrstm.com^
@@ -50303,7 +50304,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||coisj3nil.com^
 ||coiywmautzjj.com^
 ||cojewin.com^
-||cojokouwheez.net^
 ||cokedalk.com^
 ||cokedpariti.com^
 ||cokeymythos.com^
@@ -50871,7 +50871,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||contentabc.com^
 ||contentika.com^
 ||contentiq.com^
-||contentmatch.net^
 ||contents.pwc.com^
 ||contentsfeed.com^
 ||contentstream.pl^
@@ -51442,7 +51441,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||corrector.co^
 ||correioscli.sbs^
 ||correlmyoxus.com^
-||correoas.bond^
 ||correomkt.usj.es^
 ||correry.com^
 ||corriee.it^
@@ -51512,6 +51510,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cotosen.com^
 ||cotovip.com^
 ||cotrck.com^
+||cotsedemata.cfd^
 ||cottagebale.com^
 ||cottagoshop.com^
 ||cottanest.com^
@@ -51795,7 +51794,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||covidlinks.com^
 ||covidloader.com^
 ||covidmailer.com^
-||covidmapper.com^
 ||covidmarket.com^
 ||covidmonday.com^
 ||covidmuseum.com^
@@ -52638,7 +52636,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cryto.xyz^
 ||cryweb.github.io^
 ||cryy.vip^
-||cryzen.net^
 ||cryzor.com^
 ||crz.pecado.ro^
 ||crzzbyrea5.com^
@@ -52910,7 +52907,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ctss.josera.de^
 ||ctss.josera.pl^
 ||ctsuguf.shop^
-||ctt-expresso.biz^
 ||cttexoress.com^
 ||cttuttis.com^
 ||ctubhxbaew.com^
@@ -52950,7 +52946,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cu.hl.cn^
 ||cu.ma^
 ||cu9epqwr6.com^
-||cuabitoextra.com^
 ||cuacashom.com^
 ||cuanpulsa.online^
 ||cuanvix.net^
@@ -52991,7 +52986,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||cue4you.nl^
 ||cuebiq.com^
 ||cuelinks.com^
-||cuenta-app.com^
 ||cuentavala.com^
 ||cueohf.1fr1.net^
 ||cueohf.activo.mx^
@@ -54262,7 +54256,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||damelt.cz^
 ||dameparts.com^
 ||damisystem.com^
-||dammerzinn.com^
 ||dammitstoics.com^
 ||damono.shop^
 ||dampdock.com^
@@ -54308,7 +54301,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dangenaling.com^
 ||danggorilla.qpon^
 ||dangkycado.com^
-||dangkykey.online^
 ||dangkythabet.com^
 ||danglinpurrs.com^
 ||dangotech.de^
@@ -54463,7 +54455,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dartyx.fr^
 ||darumaotosi.com^
 ||darvenzurem.com^
-||darvexbrin.cyou^
 ||darwmaas.com^
 ||darxriodt.in^
 ||dasainfra.com^
@@ -55512,6 +55503,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dbc5a86729.com^
 ||dbcru.ryka.com^
 ||dbestbrands.com^
+||dbf8679aed.com^
 ||dbff6f4e78.com^
 ||dbflink.com^
 ||dbfocus.jp^
@@ -55531,6 +55523,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dblembn.shop^
 ||dblks.net^
 ||dbm-metrics-intake.datadoghq.eu^
+||dbmdcbdaopj.com^
 ||dbncp.com^
 ||dbnsd2viud.xyz^
 ||dbnwlp.xyz^
@@ -55899,6 +55892,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dealsrate.com^
 ||dealtawifi.com^
 ||dealtnubbin.qpon^
+||dealviral.de^
 ||deandrewynn.com^
 ||deangelnshop.com^
 ||deanowens.com^
@@ -55995,7 +55989,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||decrolyschool.be^
 ||decursanza.it^
 ||decursanza.tech^
-||decursanzaia.sbs^
 ||decvsm.xlmoto.se^
 ||deczthlon.fr^
 ||ded198a06d.com^
@@ -56089,7 +56082,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||deerstorm.com^
 ||deertulip.com^
 ||deeschorai.com^
-||deeshemoda.com^
 ||deeterno.cn^
 ||deezer.com/ajax/gw-light.php?method=triton.pixelTracking&
 ||def-platform.com^
@@ -56180,7 +56172,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||deko-traum.shop^
 ||dekogoods.de^
 ||dekorabatt.com^
-||dekotext.com^
 ||dektcvna.icu^
 ||del.de^
 ||del.sou.pp.ua^
@@ -56188,6 +56179,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||delapantogel.com^
 ||delaren.be^
 ||delascalles.com^
+||delawnbedin.cfd^
 ||delawstooded.com^
 ||delb.myspace.com^
 ||delcyme.org^
@@ -56277,7 +56269,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||demdex.net^
 ||demeanaffeer.com^
 ||demeiguoji.com^
-||demeindlshop.com^
 ||demenageur.com^
 ||demepatut.com^
 ||demerquinq.store^
@@ -56371,6 +56362,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||departgross.com^
 ||dependence39.com^
 ||depfile.us^
+||depierone.com^
 ||deplacer.com^
 ||deployads.com^
 ||deployfondly.com^
@@ -56381,7 +56373,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||deportevees.com^
 ||deposittick.com^
 ||depositwin.fr^
-||depot-prime.fr^
 ||depot-sale.top^
 ||depot7.com^
 ||depoz.company^
@@ -56537,6 +56528,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||deut2.fdj.fr^
 ||deut3.fdj.fr^
 ||deutchshop24.de^
+||deutkaptrade.de^
 ||deutontaper.cyou^
 ||deutscheai.net^
 ||deutsches-gut.de^
@@ -56846,14 +56838,11 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dhlagaqiu.top^
 ||dhlahjrgb.top^
 ||dhlbyshck.top^
-||dhlcsvgjk.top^
 ||dhlcwseuw.top^
 ||dhlcxvmbz.top^
 ||dhldozixf.top^
 ||dhldwthyn.top^
 ||dhlecommerce.fr^
-||dhlfl.buzz^
-||dhlfs.click^
 ||dhlgfvmld.top^
 ||dhlglobal.fr^
 ||dhlh.org^
@@ -57270,6 +57259,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dijkai.com^
 ||dik.si^
 ||dikastro.gr^
+||dikdikszizia.cfd^
 ||dikematou.com^
 ||diken.xyz^
 ||diketime.com^
@@ -57602,10 +57592,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||divertnow.com^
 ||dividano.de^
 ||dividarus-ai.net^
-||dividarus-ai.sbs^
-||dividarusai.app^
 ||dividarusai.com^
-||dividarusai.live^
 ||dividend56.top^
 ||dividonic.net^
 ||dividuotaje.com^
@@ -57695,6 +57682,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dkiig.misen.com^
 ||dkjn1bal2.com^
 ||dkkm83qokh.com^
+||dklbedash.com^
 ||dklkxb.xyz^
 ||dklwddl.cn^
 ||dkmjxh.info^
@@ -57798,7 +57786,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dllpgd.click^
 ||dlmiyun.com^
 ||dlmyfile.com^
-||dlndojbx.info^
 ||dlo.biobiene.com^
 ||dlog.pwsdk.com^
 ||dlog.wanmei.com^
@@ -58051,6 +58038,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dnps.com^
 ||dnpz123.com^
 ||dnrf0215.com^
+||dnrnxtxilgal.com^
 ||dnrrc.nixxit.com^
 ||dns-dns.com^
 ||dns-look-up.com^
@@ -58099,6 +58087,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||doable.nl^
 ||doabqu.s3.com.tw^
 ||doaclrv.shop^
+||doacox.com^
 ||doaffiliate.net^
 ||doallerer.com^
 ||doanaudabu.net^
@@ -58444,6 +58433,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dontbearobot.org^
 ||dontbeevils.de^
 ||donttbeevils.de^
+||dontworryv2.su^
 ||donusenkobi.com^
 ||donutclient.de^
 ||donutclients.net^
@@ -59038,7 +59028,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||drive.oparup.com^
 ||drive90.com^
 ||driveby-koeln.de^
-||drivecleaner.com^
 ||drivedatainc.com^
 ||driveky.com^
 ||driveldeino.com^
@@ -59822,6 +59811,9 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ducatella-ai.com^
 ||ducatella.org^
 ||ducatflapper.com^
+||duceron.com^
+||duceron.net^
+||duceron.org^
 ||ducherower.de^
 ||duchevalet.fr^
 ||duchieu.de^
@@ -59858,7 +59850,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||duessacaufle.com^
 ||duetads.com^
 ||duetcode.com^
-||duetocovid.com^
 ||duetocovid19.com^
 ||dueu.0fwg.cn^
 ||duezex.com^
@@ -59889,6 +59880,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dukerigger.com^
 ||dukhntrona.rest^
 ||dukingdraon.com^
+||dukirliaon.com^
 ||dukjinqup.in^
 ||dukkank.com^
 ||dukwznn0x.com^
@@ -60031,7 +60023,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||dvjxk947e.com^
 ||dvk-stroi.ru^
 ||dvkbfj.cn^
-||dvkbik.cfd^
 ||dvmhm.gratsi.com^
 ||dvnfo.com^
 ||dvnofknrf.cn^
@@ -60969,9 +60960,9 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||e596ovi4.xyz^
 ||e59x4phq3a.com^
 ||e5ao-ojnte.metrics-6916-r1.sussybaka.store^
+||e5er9tfyh.com^
 ||e5nnk.com^
 ||e608df03d6.com^
-||e621.bet^
 ||e67f6fea84.com^
 ||e68k5d1yw6.com^
 ||e695de9aef.com^
@@ -61202,7 +61193,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||easyplatform.com^
 ||easypost14.com^
 ||easyresearch.se^
-||easyrugs.xyz^
 ||easysecurity.net^
 ||easysexe.com^
 ||easysitelabs.my^
@@ -62678,7 +62668,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||em.iec.cat^
 ||em.mittwald.de^
 ||em4mzyvbiy.com^
-||em7bch.sbs^
 ||em7ky342lo.com^
 ||ema.hostvn.net^
 ||ema2ke4u7u.com^
@@ -62768,6 +62757,16 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||emails.hgtv.com^
 ||emails.idera.com^
 ||emails.tlc.com^
+||emailtracking-ae2.email-messaging.com^
+||emailtracking-eu.email-messaging.com^
+||emailtracking-eu1.email-messaging.com^
+||emailtracking-id1.email-messaging.com^
+||emailtracking-ny2.email-messaging.com^
+||emailtracking-us-failover.email-messaging.com^
+||emailtracking-us-weight.email-messaging.com^
+||emailtracking-us.email-messaging.com^
+||emailtracking-us2.email-messaging.com^
+||emailtracking-us3.email-messaging.com^
 ||emalio.shop^
 ||emalori.shop^
 ||emap.admedia.net^
@@ -62883,7 +62882,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||emoryday-analytics.com^
 ||emoteremex.click^
 ||emotomalf.com^
-||emovieplan.net^
 ||emp3.org^
 ||empalerposit.com^
 ||empdat.com^
@@ -63016,7 +63014,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||enedid.fr^
 ||enedis-edf.fr^
 ||enelveufry.com^
-||energiefach.com^
 ||energised.net^
 ||energizeio.com^
 ||energomash.net^
@@ -63766,7 +63763,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||espace-peage.fr^
 ||espace-plus.net^
 ||espacedblc.com^
-||espaceverts.com^
 ||espacio351.com^
 ||espanodeal.lat^
 ||espetparpa.casa^
@@ -63899,6 +63895,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||et363.com^
 ||et3lc8yoe.com^
 ||etaargon.com^
+||etab.eu^
 ||etahs.com^
 ||etahub.com^
 ||etaindia.org^
@@ -64078,7 +64075,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||eu5.net^
 ||euamonudes.com^
 ||euapp.levi.com^
-||eublackdeals.org^
 ||euboeanrakan.com^
 ||euboicarmpit.top^
 ||euc-excel-telemetry.officeapps.live.com^
@@ -65055,6 +65051,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||f38507c509.com^
 ||f3914dd1.org^
 ||f39989e6f8.com^
+||f39ed77283.com^
 ||f3a95oy5m.com^
 ||f3jxoio03eoe.top^
 ||f3wl3q92p.com^
@@ -65292,7 +65289,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||failsboidon.info^
 ||failstrike.com^
 ||fainaidea.com^
-||fainki.com^
 ||faipeeji.com^
 ||fair-2sale.com^
 ||fair-scout.com^
@@ -65347,6 +65343,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||falacamais.com^
 ||falajesus.com.br^
 ||falal.cn^
+||falawor.cyou^
 ||falco3d.com^
 ||falcon1.net^
 ||falconcave.com^
@@ -65548,6 +65545,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fartmoda.com^
 ||farvuni.shop^
 ||faryd.com^
+||faryum.com^
 ||faryzeusz.pl^
 ||fasadobygg.com^
 ||fascescrewet.com^
@@ -66448,10 +66446,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fianzalanza.net^
 ||fianzaria.net^
 ||fianzoralio.com^
-||fianzoralio.live^
 ||fianzoralio.net^
 ||fianzoralio.site^
-||fiasdnk.cyou^
 ||fiatgrabbed.com^
 ||fiawmk.empik.com^
 ||fibbooze.com^
@@ -66491,6 +66487,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fierycakes.com^
 ||fiesefalle.de^
 ||fieshu.com.cn^
+||fiesta-slots.fr^
 ||fifa15gen.com^
 ||fifa19.mobi^
 ||fifa2026.mom^
@@ -66984,7 +66981,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||first.vasuma.com^
 ||firstclick.pro^
 ||firstcloudit.com^
-||firstcraft.net^
 ||firstfrogs.com^
 ||firsthive.com^
 ||firstjessamy.com^
@@ -67089,7 +67085,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fixavcha.in^
 ||fixbet.fr^
 ||fixbetcasino.fr^
-||fixbethesap.com^
+||fixbetgiris.cfd^
 ||fixbonus.com^
 ||fixcaqrajofd.com^
 ||fixcounter.com^
@@ -67128,7 +67124,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fjmotorcars.com^
 ||fjnkvhaf.shop^
 ||fjnrh.period.co^
-||fjob.xyz^
 ||fjordbloomas.biz^
 ||fjordsand.com^
 ||fjronmao.com^
@@ -67606,7 +67601,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fmniltb.com^
 ||fmnmuuo7c.com^
 ||fmnoaqebhe.com^
-||fmoewpfn.shop^
 ||fmon.citilink.ru^
 ||fmovieshow.biz^
 ||fmoze.com^
@@ -67644,6 +67638,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||fnjdphpor.com^
 ||fnjwkyf6-analytics.convkit.com^
 ||fnjxd.shop^
+||fnkazljxdfp.com^
 ||fnl.quizizz.com^
 ||fnlovesk.best^
 ||fnlvhy.wowma.jp^
@@ -67814,6 +67809,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||footx-shop.fr^
 ||footybyte.com^
 ||fooyc.com^
+||fopkit.com^
 ||fopperyrynds.com^
 ||fopsl.cn^
 ||foqtqtpkyy.com^
@@ -68824,7 +68820,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||frsejhged.xyz^
 ||frshery.com^
 ||frsneakshop.fr^
-||frstzwd.sbs^
 ||frtortuga.fr^
 ||frtya.com^
 ||frtyb.com^
@@ -68926,6 +68921,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ft.groc.press^
 ||ft.zenway.ink^
 ||ft1.fr^
+||ft114i56v.com^
 ||ft76h.xyz^
 ||ft8e.top^
 ||ftalpidutpad.com^
@@ -70001,6 +69997,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gamemine.com^
 ||gamengirls.com^
 ||gameofbet.fr^
+||gameofbet306.com^
+||gameofbet307.com^
 ||gameoolines.com^
 ||gamepccrack.com^
 ||gamepciso.com^
@@ -70040,6 +70038,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gameslegion.com^
 ||gamesmania.shop^
 ||gameson.site^
+||gamesprite.me^
 ||gamesps4free.com^
 ||gamesrevenue.com^
 ||gamesrotator.com^
@@ -70057,7 +70056,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gametrics.techtarget.com^
 ||gametriumph.net^
 ||gameunity.ru^
-||gameuytin.site^
 ||gamevance.com^
 ||gamevant.com^
 ||gamevaults.top^
@@ -70101,6 +70099,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gamnorard.cfd^
 ||gamob.com^
 ||gamoshi.io^
+||gamuts.info^
 ||gamutscrewed.com^
 ||gan-services.fr^
 ||ganalytics.live^
@@ -70140,6 +70139,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gao.ynet.com^
 ||gaoduan.cc^
 ||gaoguai.com^
+||gaohax.com^
 ||gaomingbo.com^
 ||gaoshouyou.com^
 ||gaothings.com^
@@ -70866,6 +70866,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gerbil.buf.build^
 ||gerdetect.de^
 ||gereedschapte.ch^
+||gereedstore.shop^
 ||geriamedica.pl^
 ||gerimpigfoot.com^
 ||gerland.ol.fr^
@@ -71617,8 +71618,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gilatkphexit.in^
 ||gildenseite.de^
 ||gildtrade-es.net^
-||gildtrade-es.pro^
-||gildtrade.pro^
 ||gilgulberat.cfd^
 ||gill.pk^
 ||gillne.de^
@@ -71725,8 +71724,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gitajwl.com^
 ||gitak.top^
 ||gitam.co.il^
-||gitapp.click^
-||gitcompiler.com^
 ||gitcrumbs.com^
 ||githu.com^
 ||github.co.com^
@@ -72069,15 +72066,12 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||glqxiazai.com^
 ||glqxmrisxuaq.com^
 ||glrkm.com^
-||gls-gromup.click^
-||gls-gronup.click^
 ||gls-groump.cfd^
 ||gls-grouop.icu^
 ||gls-groupm.cc^
 ||gls-groutp.bond^
 ||gls-groutp.icu^
 ||gls-grouxp.bond^
-||gls-grouyp.bond^
 ||gls-spain.fr^
 ||glsmy.click^
 ||glssp.jp^
@@ -72737,7 +72731,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||go88a.club^
 ||go88bet.net^
 ||go88club.app^
-||go88code.com^
 ||go88v2.top^
 ||go88vin.club^
 ||go88vin.net^
@@ -72915,7 +72908,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||goisbasting.com^
 ||goivmzupyce.top^
 ||gojiberry500.pl^
-||gojsbyt.com^
 ||gojsmanager.com^
 ||gojunkclean.cn^
 ||gokinjolove.jp^
@@ -73096,7 +73088,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gongenic.com^
 ||gongxifc.com^
 ||gongyong002.xyz^
-||gongzhushe.com^
 ||gonionstroys.com^
 ||gonowx.com^
 ||gonpc.com^
@@ -73186,6 +73177,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||googletraveladservices-cn.com^
 ||googletraveladservices.com^
 ||googlf.com^
+||googlie.vip^
 ||googlo-analytics.com^
 ||googlre.it^
 ||googlus.com^
@@ -73382,8 +73374,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||govaj.com^
 ||govazd.am^
 ||govchengdu.cn^
-||gove-updaate.com^
-||gove-update.com^
 ||goveanrs.org^
 ||govearali.org^
 ||gover.top^
@@ -73442,6 +73432,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gp47.com^
 ||gparted.fr^
 ||gparted.it^
+||gparted.net^
 ||gpb-bank.pl^
 ||gpcasla.org^
 ||gpcrn.com^
@@ -73554,6 +73545,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||grandcapital.net^
 ||grandcomms.cn^
 ||granddex.io^
+||grandideapay.com^
 ||grandkingdom.com^
 ||grandmasterj.com^
 ||grandsoft.uz^
@@ -75948,7 +75940,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gtmsc.calco.nl^
 ||gtmss.aubade.com^
 ||gtmss.bigordi.pl^
-||gtmss.coin.it^
 ||gtmss.courir.com^
 ||gtmss.dpam.com^
 ||gtmss.funko.com^
@@ -75980,6 +75971,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||gtsmobi.com^
 ||gttportu.2ix.at^
 ||gtuavqu.icu^
+||gtunkeaczwwi.in^
 ||gtvn.net^
 ||gtw.vlex.com^
 ||gtw.xvideos.fr^
@@ -76064,6 +76056,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||guillradio.store^
 ||guilty-a.com^
 ||guiltymince.com^
+||guimant.com^
 ||guimpefesses.com^
 ||guindeencurl.com^
 ||guineafine.com^
@@ -76634,7 +76627,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hacklink.tech^
 ||hacklot.com^
 ||hacklq.com^
-||hackmeta.pro^
 ||hackmyapp.net^
 ||hackoffer.com^
 ||hackphat.com^
@@ -76746,6 +76738,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hakerzy.net^
 ||hakgojae.com^
 ||hakimrazalan.com^
+||hakisition.co^
 ||hakkipay.net^
 ||hakluqornnp.in^
 ||halagifts.com^
@@ -77001,6 +76994,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||haresmodus.com^
 ||harikasitem.com^
 ||hariken.co^
+||haringmohurs.com^
 ||harithasolar.com^
 ||harksifrit.com^
 ||harkssnurp.com^
@@ -77531,6 +77525,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hederich-co.de^
 ||hedeuntacks.com^
 ||hedge.jymbro.app^
+||hedgerwyn.net^
 ||hedgesniffle.com^
 ||hedgies.io^
 ||hedgybache.com^
@@ -78132,6 +78127,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hicskh2.com^
 ||hicuci2f9bd.net^
 ||hid24.com^
+||hiddenbar.app^
 ||hiddenjack-fr.fr^
 ||hiddenjack.fr^
 ||hiddenseet.com^
@@ -78191,6 +78187,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||highmetrics.com^
 ||highnoongear.com^
 ||highodds.site^
+||highon.top^
 ||highpro1.com^
 ||highratecpm.com^
 ||highroller.fr^
@@ -78292,7 +78289,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hirofe.digital^
 ||hiromaplast.com^
 ||hirony.xyz^
-||hiropiv.top^
 ||hirorigo.net^
 ||hirozon.info^
 ||hirstminnow.com^
@@ -78911,7 +78907,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||hongfachn.com^
 ||honghot.cam^
 ||hongmao39.top^
-||hongqifuli.com^
 ||hongteng.xyz^
 ||hongyun.life^
 ||hongze.info^
@@ -80919,7 +80914,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ifigent.com^
 ||ifilmovi.com^
 ||ifinishlines.com^
-||ifiz.com^
 ||iflirts.com^
 ||ifnb6hfem.com^
 ||ifomkvzj.com^
@@ -80948,7 +80942,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ig.kthb.app^
 ||ig.nadex.com^
 ||ig.nukefans.net^
-||ig4ta.com^
 ||igame2steam.com^
 ||igamespod.com^
 ||igaming.biz^
@@ -81204,6 +81197,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ill-fatedodd.com^
 ||ill3.com^
 ||illapax.net^
+||illhdguwdgp.com^
 ||illiap.com^
 ||illinvention.com^
 ||illiqmemor.casa^
@@ -81545,6 +81539,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||imiclick.org^
 ||imiclk.com^
 ||imidobegone.com^
+||imiitrk23.com^
 ||imimobile.com^
 ||imindmap.cc^
 ||iminent.com^
@@ -81796,7 +81791,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||incomdelto.casa^
 ||incomehippo.com^
 ||incomeupdate.com^
-||incomewave.net^
 ||incoming-telemetry.thunderbird.net^
 ||incontext.pl^
 ||incoprimedec.com^
@@ -83230,6 +83224,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||iseawave.com^
 ||isegory.shop^
 ||isegrimbough.com^
+||isencao.click^
 ||iserinekugel.com^
 ||isettatech.com^
 ||iseuaa.olx.pl^
@@ -83288,7 +83283,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||isoon.net^
 ||isoplac11.fr^
 ||isoprengra.store^
-||isoprogaming.net^
 ||isoreli.shop^
 ||isoroms.com^
 ||isotoner.com^
@@ -84331,7 +84325,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jemburo.shop^
 ||jemlitcasino.fr^
 ||jemmllcinfo.com^
-||jengafinance.net^
 ||jeni.org^
 ||jenicdntc.com^
 ||jenkinkuttab.com^
@@ -84534,7 +84527,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jiamiwa.com^
 ||jianbaimei.com^
 ||jiangmg.com^
-||jiangsuxuyue.com^
 ||jiankongbao.com^
 ||jianpian.vip^
 ||jianyihang.com^
@@ -84624,7 +84616,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jinnanjj.com^
 ||jinnf.cn^
 ||jinniu168.com^
-||jinniuddos8.com^
 ||jinrongwang.net^
 ||jinsha3888.com^
 ||jinshagt222.com^
@@ -84707,7 +84698,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jja44.com^
 ||jjade.xyz^
 ||jjb168.net^
-||jjbkjil.com^
 ||jjbyyelpd.com^
 ||jjc11.com^
 ||jjc22.com^
@@ -85219,7 +85209,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jpg22.sbs^
 ||jpg23.sbs^
 ||jpg24.sbs^
-||jpg25.sbs^
 ||jpg26.sbs^
 ||jpg27.sbs^
 ||jpg28.sbs^
@@ -85353,6 +85342,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jrdkc.com^
 ||jrds.net.cn^
 ||jreauto.de^
+||jreomcxavh.in^
 ||jrfa.net^
 ||jrfjcn.mebeli.bg^
 ||jrge.cn^
@@ -85535,7 +85525,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jscoinminer.com^
 ||jscount.com^
 ||jscse.net^
-||jscxsy.com^
 ||jsczde.cn^
 ||jsdeliver.net^
 ||jsdelivr.vip^
@@ -85681,7 +85670,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||jubna.com^
 ||jubnaadserve.com^
 ||jubres.xyz^
-||jucheng888.com^
 ||jucunavinca.com^
 ||jucxhidpig.in^
 ||judaismjef.com^
@@ -86496,7 +86484,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kaqohxojp.in^
 ||kaqyboa.com^
 ||karachiimpex.com^
-||karaffen-de.com^
 ||karafutem.com^
 ||karahiwala.net^
 ||karakasa.com^
@@ -86609,6 +86596,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kawa11.space^
 ||kawabe.es^
 ||kawarayu.net^
+||kawhkemuc.in^
 ||kawinhome.com^
 ||kawo77.com^
 ||kaxsdc.com^
@@ -86662,7 +86650,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kbz0pwvxmv.com^
 ||kbzdxt.com^
 ||kc-valves.com^
-||kc-video.xyz^
 ||kc.hl.cn^
 ||kc30leutua.top^
 ||kc316.com^
@@ -86927,7 +86914,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kesevitamus.com^
 ||keskin-pop.vip^
 ||keskit.site^
-||kessendijkai.net^
 ||kesseolluck.com^
 ||kesslerpark.org^
 ||kesug.com^
@@ -86995,7 +86981,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||keytrack.de^
 ||keytui.com^
 ||keyturn-ai.com^
-||keywealthltd.net^
 ||keywee.co^
 ||keywordbara.com^
 ||keywordmax.com^
@@ -87036,7 +87021,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kfzamt.de^
 ||kfznachweis.de^
 ||kfzproof.de^
-||kg-analytics-lime.vercel.app^
 ||kg-legacy-analytics.servicebus.windows.net^
 ||kg.getdtoxed.com^
 ||kg365officiel.fr^
@@ -87154,6 +87138,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kiepscy.evai.pl^
 ||kierwg.enzzo.gr^
 ||kiesta.net^
+||kiewnk.cyou^
 ||kiezstoff.shop^
 ||kifyeldd.top^
 ||kighmh.nelson.nl^
@@ -87455,6 +87440,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kkc.tech^
 ||kkczadzgl.com^
 ||kkdsdlc.com^
+||kkdsqpjxm.com^
 ||kkezithfo.in^
 ||kkf.sxdxsfw.com^
 ||kkgol.fr^
@@ -87706,7 +87692,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||knacads.com^
 ||knalc.com^
 ||knaqsn.okuta.com^
-||knary.xyz^
 ||knast-papier.com^
 ||knb.hlgmsy.com^
 ||knbbb.diesel.com^
@@ -87852,7 +87837,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||koiwazurai.com^
 ||koji-analytics.com^
 ||kokanjo.net^
-||kokatrade.com^
 ||koki-seo.pro^
 ||koko138g.com^
 ||koko188-dk.com^
@@ -87882,6 +87866,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kombini.fr^
 ||kombr.ru^
 ||komi.lt^
+||komikdoujin.com^
 ||komm.saug.us^
 ||kommodende.com^
 ||komo-bet.fr^
@@ -88417,7 +88402,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||kuchinawa.com^
 ||kucku.gigago.vn^
 ||kuclub6.com^
-||kucoin800.com^
+||kucoin128.com^
+||kucoin598.com^
 ||kudapoiti.by^
 ||kudbudqc.com^
 ||kudcpearvwa.com^
@@ -89155,7 +89141,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lampendream.com^
 ||lampeplus.de^
 ||lampertheim.net^
-||lampeverkauf.com^
 ||lampfensured.cfd^
 ||lamplow.com^
 ||lamplynx.com^
@@ -89203,6 +89188,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||landonv.com^
 ||landovn.com^
 ||landpiv.com^
+||landr-atlas.com^
 ||landril.com^
 ||landsizes.com^
 ||landsuites.com^
@@ -89995,6 +89981,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lekturymp3.pl^
 ||lekuad.com^
 ||lel704cjev.com^
+||leliaroture.cyou^
 ||lelzbtm2o.com^
 ||lemaillotdor.fr^
 ||lemanwatches.fr^
@@ -90697,7 +90684,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||limebike9.com^
 ||limecodesign.com^
 ||limei.com^
-||limeihb.com^
 ||limelight.ie^
 ||limenturmut.qpon^
 ||limepeal.com^
@@ -91208,7 +91194,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||linorea.shop^
 ||linostee.com^
 ||linqado.de^
-||linqk.cyou^
 ||lintastogel.com^
 ||linthermands.pro^
 ||lintyahimsas.com^
@@ -91234,7 +91219,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||liontx.stream^
 ||lionvaultora.com^
 ||lior-orvalis.net^
-||liora-ai.net^
 ||liorjd.shop^
 ||lipapv1.com^
 ||lipbmatk.in^
@@ -91360,7 +91344,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||liuliguo.com^
 ||liupan.asia^
 ||liusanjie.cc^
-||liuyhj.click^
 ||liuyimin5.cn^
 ||liuyunge.com^
 ||livanovahome.com^
@@ -91407,7 +91390,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||livedarknet.com^
 ||livedecnow.com^
 ||livedecwow.com^
-||livedesk.xyz^
 ||liveexpert.ru^
 ||livefyre.com^
 ||livegeaster.shop^
@@ -92482,7 +92464,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||log.kgmobi.com^
 ||log.kill3.com^
 ||log.kino-dom.org^
-||log.kitarx.com^
 ||log.klapp.mobi^
 ||log.klook.com^
 ||log.kmplayer.com^
@@ -93074,7 +93055,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lorymo.online^
 ||los-millares.com^
 ||los40.com.gt^
-||losa45.lat^
 ||loscl.uk^
 ||lose4admin.de^
 ||losecounter.de^
@@ -93566,7 +93546,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lucky-plenty.com^
 ||lucky-star8.com^
 ||lucky-throat.com^
-||lucky-wave-fr.fr^
 ||lucky-wins.fr^
 ||lucky135.com^
 ||lucky168.shop^
@@ -93752,6 +93731,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||luminous.games^
 ||luminousrev.com^
 ||luminvestry.com^
+||lumirbrin.cyou^
 ||lumiskinfr.fr^
 ||lumitos.com^
 ||lumivale.org^
@@ -93782,6 +93762,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lunashelf.shop^
 ||lunaslots.fr^
 ||lunaticjazz.com^
+||lunavo.cyou^
 ||luncero.digital^
 ||lundapuranas.com^
 ||lundevra.live^
@@ -94049,6 +94030,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||lycjsix.cn^
 ||lyconet.com^
 ||lyconsulting.ca^
+||lycosacormel.com^
 ||lycosinc.org^
 ||lycosu.com^
 ||lycur-trd.com^
@@ -95515,7 +95497,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||madnna.jp^
 ||madopi.com^
 ||madoverrice.com^
-||madrogainatm.net^
 ||mads.amazon-adsystem.com^
 ||mads.com^
 ||mads.meituan.com^
@@ -95542,8 +95523,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mafeyyoyo.com^
 ||mafia-bonus.fr^
 ||mafia-casinos.fr^
-||mafia-enligne.fr^
-||mafia-online.fr^
 ||mafiacasino.fr^
 ||mafiacasinoo.fr^
 ||mafiadarnix.com^
@@ -96003,6 +95982,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mantra-7.net^
 ||mantra7.net^
 ||mantra77.jp^
+||mantradex.app^
+||mantradex.zone^
 ||mantrafox.com^
 ||manturo.de^
 ||manualdrain.com^
@@ -96054,7 +96035,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mapi.m.jd.com^
 ||mapimwp.org^
 ||mapixl.com^
-||maple-game.space^
 ||maple30.com^
 ||maplecoral.com^
 ||maplin.hu^
@@ -96077,7 +96057,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||maptensor.com^
 ||mapvaa.reloj.es^
 ||mar69.com^
-||mar86.com^
 ||maraemudhook.com^
 ||maraisbowtie.com^
 ||marajor.com^
@@ -96663,6 +96642,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||matomo.eboxx.at^
 ||matomo.ebuch.de^
 ||matomo.ecam.fr^
+||matomo.eching.de^
 ||matomo.ecnl.org^
 ||matomo.ecoe.vn^
 ||matomo.econex.de^
@@ -96884,6 +96864,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||matomo.jymeo.com^
 ||matomo.k-pzts.pl^
 ||matomo.kafit.se^
+||matomo.kamenz.de^
 ||matomo.karame.de^
 ||matomo.karel.be^
 ||matomo.kau.se^
@@ -97233,7 +97214,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||matomo.teuto.net^
 ||matomo.tg.ch^
 ||matomo.tiomio.pl^
-||matomo.titus.at^
 ||matomo.titus.de^
 ||matomo.tks.eu^
 ||matomo.tobit.com^
@@ -97246,6 +97226,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||matomo.trisec.de^
 ||matomo.tsnet.it^
 ||matomo.ttg.at^
+||matomo.tu9.de^
 ||matomo.turku.fi^
 ||matomo.tutu.ru^
 ||matomo.tv1.eu^
@@ -97408,7 +97389,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||maturequart.com^
 ||maturidence.com^
 ||maturienza.com^
-||maturienza.pro^
 ||matzotipid.click^
 ||mauchaza.com^
 ||mauchopt.net^
@@ -97501,7 +97481,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||maxiprecio.com^
 ||maxiprog.xyz^
 ||maxis-a.biz.id^
-||maxis-a.shop^
 ||maxis-es.one^
 ||maxis-o.shop^
 ||maxis-p.shop^
@@ -97661,7 +97640,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mc-analytics.suzuki.de^
 ||mc-aoyama.com^
 ||mc-brennholz.com^
-||mc-donalds.fr^
 ||mc-live.online^
 ||mc-nudes.com^
 ||mc.bruker.com^
@@ -98414,6 +98392,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||meinmagenta.app^
 ||meinradladen.com^
 ||meintechnik.de^
+||meintomtom.de^
 ||meinuoka.com^
 ||meinuovip.com^
 ||meiotussive.com^
@@ -98886,6 +98865,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics-fourplayers.junglefrog.com^
 ||metrics-fp.yemeksepeti.com^
 ||metrics-fr.connox.ch^
+||metrics-freedommedia.platform24.tv^
 ||metrics-ga.an.r.appspot.com^
 ||metrics-gateway.sembo.com^
 ||metrics-gen2.openvpn.net^
@@ -98927,6 +98907,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics-plotter.staging.muzzley.com^
 ||metrics-pro-in.cometchat.io^
 ||metrics-pro-london.cometchat.io^
+||metrics-prod-hdghbzhtavgcb6gu.z01.azurefd.net^
 ||metrics-prod.augmentation.hrs.com^
 ||metrics-prod.barclaycardus.com^
 ||metrics-prod.suno.com^
@@ -99651,6 +99632,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics.boxt.co.uk^
 ||metrics.bpc.ag^
 ||metrics.brandfield.nl^
+||metrics.brandiser.net^
 ||metrics.brandnamic.com^
 ||metrics.brandnamic.tech^
 ||metrics.brastop.com^
@@ -100247,7 +100229,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics.drugpricinglaw.com^
 ||metrics.drukbedrijf.nl^
 ||metrics.drumbeatsonline.com^
-||metrics.dshs-koeln.de^
 ||metrics.dt.dbankcloud.cn.intern.schreinereistumpf.de^
 ||metrics.dt.dbankcloud.cn^
 ||metrics.dts.com^
@@ -100452,6 +100433,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics.evrysdi.com^
 ||metrics.ewstv.com^
 ||metrics.ewv-hamm-netz.de^
+||metrics.eww.gg^
 ||metrics.examinebiosimilars.com^
 ||metrics.exchangerate.management^
 ||metrics.exolyt.com^
@@ -101197,6 +101179,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics.judgemathistv.warnerbros.com^
 ||metrics.juiceplus.com^
 ||metrics.jules.com^
+||metrics.jumanji.movie^
 ||metrics.jumpforward.com^
 ||metrics.jungheinrich-profishop.co.uk^
 ||metrics.jungheinrich-profishop.cz^
@@ -102118,6 +102101,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||metrics.paisan.fr^
 ||metrics.palaceresorts.com^
 ||metrics.palopmed.com^
+||metrics.pamutlabor.hu^
 ||metrics.panasonic.biz^
 ||metrics.panasonic.com^
 ||metrics.panasonic.jp^
@@ -104340,7 +104324,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mingvip.com^
 ||minhagkrait.com^
 ||minhahchicky.com^
-||minhngoc.bet^
 ||minhngocmb.com^
 ||minhngocvn.com^
 ||mini-analytics-innosee-team.vercel.app^
@@ -104839,6 +104822,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mm88ibc.com^
 ||mm9asw.top^
 ||mmaaxx.com^
+||mmabughapo.in^
 ||mmadsgadget.com^
 ||mmaglobal.com^
 ||mmajerski.pl^
@@ -105281,6 +105265,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mochibot.com^
 ||mockcustrel.qpon^
 ||mockdealzone.com^
+||mockingcard.com^
 ||mockingfish.com^
 ||mocoendball.top^
 ||modabet.fr^
@@ -105442,6 +105427,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||moldsspinel.com^
 ||mole.bteam.co^
 ||moleconcern.com^
+||moleformac.net^
+||molemac.com^
 ||molesi.info^
 ||molewin.com^
 ||molilulu.com^
@@ -105655,7 +105642,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||monxserver.com^
 ||moobtcnse.xyz^
 ||mooddivided.com^
-||moodhood-analytics.livedigital.space^
 ||moodhood-analytics.teleboss.ru^
 ||moodle-analytics.unifi.it^
 ||moodoo.com.cn^
@@ -106336,7 +106322,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||msphb-02.com^
 ||mspq9-02.com^
 ||mspt9-01.com^
-||msptb-01.com^
 ||mspu9-01.com^
 ||mspub-01.com^
 ||mspw.pl^
@@ -107219,7 +107204,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||mynetreklam.com^
 ||mynewcounter.com^
 ||mynfwwk.com^
-||mynhusnc.shop^
 ||myniceposts.com^
 ||mynkai.com^
 ||mynpost.us.cc^
@@ -107262,7 +107246,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||myreferer.com^
 ||myrfdq.emmi.jp^
 ||myrnovika.com^
-||myroaster.xyz^
 ||myroitracking.com^
 ||myroledance.com^
 ||myrrhbehorn.com^
@@ -107990,7 +107973,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nbedwwb.in^
 ||nbet.com^
 ||nbfieef.cn^
-||nbg-gov.com^
 ||nbg.seagate.com^
 ||nbgorv.cn^
 ||nbgsintl.com^
@@ -108327,6 +108309,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nestscape.com^
 ||nestscapehub.com^
 ||nestverra.com^
+||nestvoyage8.com^
 ||neszmely.eu^
 ||net-ads.mk^
 ||net-echo.com^
@@ -108507,7 +108490,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||neural.myth.dev^
 ||neuralprofit.net^
 ||neurath.net^
-||neuravela.org^
 ||neurixapp.net^
 ||neuro-id.com^
 ||neurodiver.store^
@@ -108827,7 +108809,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nexolc.com^
 ||nexonmarkets.com^
 ||nexorabio.org^
-||nexorivagpt.org^
 ||nexoscans.com^
 ||nexosmods.com^
 ||nexprofx.com^
@@ -109292,7 +109273,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||njchkt.com^
 ||njcyt.com^
 ||njdwxxyem.com^
-||njfsk.com^
 ||njih.net^
 ||njjpal8trk.com^
 ||njkr.com^
@@ -109359,6 +109339,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nlkylpo.com^
 ||nllmzabgairu.com^
 ||nlltonsort.shop^
+||nlmircdn.com^
 ||nlnbkdu.in^
 ||nlog.baidu.com^
 ||nlog.droid4x.cn^
@@ -109487,7 +109468,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nobleglove.pro^
 ||noblehart.shop^
 ||nobleledgivo.com^
-||nobleplazora.com^
 ||noblesweb.com^
 ||noblok.com^
 ||nobodymiller.com^
@@ -109541,6 +109521,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nohboard.org^
 ||nohcff.xyz^
 ||nohowsankhya.com^
+||nohu28.world^
 ||noi9va4ewa.com^
 ||noibu.com^
 ||noing.co.id^
@@ -109886,6 +109867,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||noyyrlvrby.com^
 ||nozawashoten.com^
 ||nozawin.com^
+||nozibutle.cfd^
 ||np.alkhateeb.ae^
 ||np6.eu^
 ||npario-inc.net^
@@ -110239,7 +110221,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||nureli.shop^
 ||nurholdance.com^
 ||nurholdance.net^
-||nurholdance.pro^
 ||nurioso.com^
 ||nurobi.info^
 ||nurpeki.shop^
@@ -110995,6 +110976,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ocs.hagerty.com^
 ||ocs.opodo.fr^
 ||oct8ne.com^
+||octaexpert.com^
 ||octamunham.casa^
 ||octan.foundr.com^
 ||octaneblood.com^
@@ -112346,7 +112328,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||onwey.com^
 ||onxcciarjon.com^
 ||onxgaladrj.in^
-||onxouiwn.shop^
 ||onxzwofhaft.com^
 ||onyvelamen.click^
 ||onyxalliance.org^
@@ -112492,6 +112473,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||openbook.net^
 ||opencandy.com^
 ||opencartway.shop^
+||opencello.me^
 ||openclaw.im^
 ||openclaws.io^
 ||openclick.com^
@@ -112795,6 +112777,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||orbit.tm-awx.com^
 ||orbitalops.io^
 ||orbitcarrot.com^
+||orbitcdn.monster^
 ||orbitcowbind.com^
 ||orbitdrift.click^
 ||orbitload.online^
@@ -112816,6 +112799,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||orcaslicer.app^
 ||orcaslicer.cn^
 ||orcaslicer.co^
+||orcaslicer.io^
+||orcaslicer.me^
 ||orcaslicer.net^
 ||orcaslicer.org^
 ||orcaslicer.pro^
@@ -113063,6 +113048,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||osd.oxygem.it^
 ||osdb.link^
 ||osdkupdatenw.com^
+||osdrupszocu.in^
 ||osef.co.il^
 ||oselaziffs.cyou^
 ||osgear.ws^
@@ -113336,6 +113322,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ouraltis.de^
 ||ourblogthing.com^
 ||ourcoolposts.com^
+||ourdream.ai^
 ||ourdream01.com^
 ||ourhobby.com^
 ||ourl.cn^
@@ -113497,6 +113484,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ovulemailmen.com^
 ||ovv2-h6.web.app^
 ||ovvrlo.parfym.se^
+||ovwogplajnc.in^
 ||ow-scanx-analytics.dhan.co^
 ||ow.biqugego.com^
 ||ow5a.net^
@@ -113506,6 +113494,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||owabia.com^
 ||owala-usa.com^
 ||owala.com.de^
+||owalaaustrla.at^
 ||owalabutelka.com^
 ||owalabutelka.pl^
 ||owalafr.fr^
@@ -113541,6 +113530,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||owlsurveys.com^
 ||owltin.com^
 ||owltrack.com^
+||owltulip.com^
 ||owlunimmvn.com^
 ||owmjubwiggta.in^
 ||own3d.tv^
@@ -113610,7 +113600,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||oxwsfitucxc.in^
 ||oxybe.com^
 ||oxygenfuse.com^
-||oxygentherap.com^
 ||oxysoft.ru^
 ||oxystc.com^
 ||oyamakagu.com^
@@ -113664,6 +113653,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ozoj.com^
 ||ozonemedia.com^
 ||ozonerrebuoy.com^
+||ozotypealisp.com^
 ||ozrnsf3ta.com^
 ||ozstrumph.qpon^
 ||ozsvnlo.com^
@@ -114230,6 +114220,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||panasonic-fr-beacons.xumo.com^
 ||panasonic-it-beacons.xumo.com^
 ||panasonic-uk-beacons.xumo.com^
+||panbkgd.click^
 ||panbrennholz.de^
 ||pancake.run^
 ||panda.kasika.io^
@@ -114340,7 +114331,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||paralspast.casa^
 ||parameter.dk^
 ||parametre.online^
-||parasa-sp.com^
 ||paraskov.com^
 ||paravaprese.com^
 ||parcel.deliv.com^
@@ -114676,7 +114666,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||paydevlet-ai.pro^
 ||paydotcom.com^
 ||payeddrub.com^
-||payeessarif.com^
 ||payeeveray.com^
 ||paygamesport.net^
 ||payhawk.co.com^
@@ -114700,7 +114689,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||paypalcz.cz^
 ||paypalssl.doubleclick.net^
 ||paypay-pl.eu.cc^
-||paypay-pl1.my.id^
 ||paypay-pl3.my.id^
 ||paypaywisp.com^
 ||payperpost.com^
@@ -115101,7 +115089,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pelunyvoran.pro^
 ||peluxiv.com^
 ||pema.cl^
-||pemexia.net^
 ||pemorax.com^
 ||pemorax.online^
 ||pemsrv.com^
@@ -115126,6 +115113,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||penminvoldor.com^
 ||penniedcrig.com^
 ||penniedtache.com^
+||pennilooted.cfd^
 ||pennygown.com^
 ||pennynetwork.com^
 ||pennyweb.com^
@@ -115461,6 +115449,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pghwwjd.com^
 ||pgiguiqult.com^
 ||pgjazhdxsg.com^
+||pgking.sbs^
 ||pgmcdn.com^
 ||pgmediaserve.com^
 ||pgmvip.com^
@@ -115549,7 +115538,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||phanquang.vn^
 ||phantarctica.com^
 ||phantom-mods.com^
-||phantom-us.com^
 ||phantom.lol^
 ||phantomhacker.su^
 ||phantomlocal.com^
@@ -115819,7 +115807,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||phwisconsin.com^
 ||phy557ovg.pro^
 ||phycichefty.com^
-||phygcsforum.life^
 ||phylumslypes.top^
 ||phynefopsu.com^
 ||phyohrgufz.in^
@@ -116197,6 +116184,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pistekernos.cfd^
 ||pistipodom.casa^
 ||pistolo1.fr^
+||pisumwintle.cyou^
 ||pita-rina.com^
 ||pitakchon.com^
 ||pitaltoid.com^
@@ -116829,6 +116817,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pixel.yext-pub.com^
 ||pixel.yobi.ai^
 ||pixel.yola.com^
+||pixel.zerocdn.com^
 ||pixel.zuhrtech.com^
 ||pixel1.loox.io^
 ||pixel2.realclever.com^
@@ -116866,6 +116855,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pixels-api.byinti.com^
 ||pixels-cache.icelandair.com^
 ||pixels.afcdn.com^
+||pixels.ai^
 ||pixels.api.snagajob.com^
 ||pixels.argusplatform.com^
 ||pixels.boxberry.ru^
@@ -117375,6 +117365,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pliea.com^
 ||pliing.com^
 ||plimazo.shop^
+||plinko--jeu.fr^
 ||plinko-bonus.fr^
 ||plinko-demo.fr^
 ||plinko.com.pl^
@@ -117430,7 +117421,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ploybite.com^
 ||plp.linxio.com^
 ||plperia.com^
-||plposti.com^
 ||plqrvnpy.com^
 ||plr2u.com^
 ||plrjs.org^
@@ -117563,7 +117553,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pn.vg^
 ||pn42gxzur.com^
 ||pn9f3utrxu.com^
-||pnaf-ai.live^
 ||pnaf-ai.net^
 ||pnaf-ia.com^
 ||pnav.jp^
@@ -117678,6 +117667,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||podqueen.com^
 ||podruzke.ru^
 ||podscribe.com^
+||podstudioapp.com^
 ||poduridcanid.com^
 ||podzialowin.com^
 ||poemaround.cyou^
@@ -118110,8 +118100,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||portiasaigon.com^
 ||portlydrum.com^
 ||portmap.io^
-||portmarzeai.com^
-||portmarzeai.net^
 ||portnell.com^
 ||portslocked.com^
 ||portsreality.com^
@@ -118345,8 +118333,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pphwrevr.com^
 ||ppivnote.com^
 ||ppkufuc5vg.com^
-||pplaxs.bond^
-||pplaxv.click^
 ||pplnjoow.com^
 ||pplpost24.eu.cc^
 ||pplstmhz.shop^
@@ -118591,6 +118577,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pretty-fly4.net^
 ||prettyaccord.com^
 ||prettydemo.com^
+||prettyjson.ink^
 ||prettykite.com^
 ||prettyroad.biz^
 ||prettyroad.mobi^
@@ -118675,7 +118662,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||primeleech.com^
 ||primenew.digital^
 ||primepharm24.com^
-||primesentia.app^
 ||primesentia.tech^
 ||primesnew.com^
 ||primetag.net^
@@ -119511,7 +119497,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ptwmjmp.com^
 ||ptwmstc.com^
 ||ptwmstcnt.com^
-||ptwrd.lat^
 ||ptwrdz.live^
 ||ptxcfn.icu^
 ||ptxzwk37qpu.com^
@@ -119770,6 +119755,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pumproll.online^
 ||pumpsblanked.com^
 ||puna.pl^
+||punabuse.com^
 ||punchbox.org^
 ||puncherr.com^
 ||punchmedia.ru^
@@ -120200,6 +120186,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||pxf.io^
 ||pxi.pub^
 ||pxkvhqunujrx.com^
+||pxl.adspire.io^
 ||pxl.adsrv001.com^
 ||pxl.datafyhq.com^
 ||pxl.fm^
@@ -120392,7 +120379,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qacad.goasrv.com^
 ||qadmero.shop^
 ||qadrivo-ai.com^
-||qadrivo.pro^
 ||qaein.coach.com^
 ||qaflzymiq.in^
 ||qaghoz.com^
@@ -120516,7 +120502,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qd32n9lpq.com^
 ||qd38xgoin9.com^
 ||qdb.qount.io^
-||qdchunyu.com^
 ||qdcode.com^
 ||qdczx66.com^
 ||qddlm.com^
@@ -120558,7 +120543,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qerpks.rollei.de^
 ||qerusgreyt.com^
 ||qervoswapatm.net^
-||qervoswapatm.pro^
 ||qerywae.com^
 ||qeryz.com^
 ||qerzavi.shop^
@@ -120949,6 +120933,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qq.medvi.org^
 ||qq167.com^
 ||qq2tdd0xx.com^
+||qq339.com^
 ||qq4g.cn^
 ||qq51f.short.gy^
 ||qq61.com^
@@ -121066,7 +121051,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qtj0.destinia.pl^
 ||qtk9cdrew.com^
 ||qtljl.hopwtr.com^
-||qtlzk.co^
 ||qtmdzsj.cn^
 ||qtmojo.com^
 ||qtnmz.dweva.com^
@@ -121132,20 +121116,14 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||quanta-wave.com^
 ||quanta.la^
 ||quantaraapp.net^
-||quantarucho.com^
 ||quantcast.com^
 ||quantcount.com^
-||quantelazzi.app^
-||quantelazzi.biz^
 ||quantelazzi.net^
-||quantelazzi.pro^
 ||quantelgptv7.net^
 ||quantelona.sbs^
-||quantezastro.com^
-||quanteziccio.com^
 ||quantezinhox.net^
-||quantezuzco.com^
 ||quantia.cc^
+||quantifygolf.com^
 ||quantiumax.net^
 ||quantiumax.one^
 ||quantiumflex.com^
@@ -121182,7 +121160,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||quartic.pl^
 ||quartier97.shop^
 ||quartzlotus.com^
-||quartzstoat.vip^
 ||quaruzon.com^
 ||quaryget.org^
 ||quasargaming.com^
@@ -121368,6 +121345,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qumrexo.com^
 ||qunphoty.com^
 ||quntum-ai.net^
+||quntum-ai.pro^
 ||quoits96.top^
 ||quokbubble.org^
 ||quokkacheeks.com^
@@ -121509,7 +121487,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||qzaaqrzuzxi.com^
 ||qzacz3uwy.com^
 ||qzaorxwi.com^
-||qzbacts.com^
 ||qzbxfs.com^
 ||qzcxtm.mango.com^
 ||qzda.cc^
@@ -121760,6 +121737,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||radexports.com^
 ||radfahrzeit.com^
 ||radfit24.com^
+||radfugoc.in^
 ||radhandel24.de^
 ||radi.l27.cz^
 ||radiantack.com^
@@ -122383,6 +122361,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||readserv.com^
 ||readserver.cachefly.net^
 ||readserver.net^
+||readthisweb.com^
 ||readto.ru^
 ||readvesti.ru^
 ||ready.aljut.com^
@@ -122815,6 +122794,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||regulushamal.top^
 ||rehadat-tracking.iwmedien.de^
 ||rehearsal55.top^
+||rehidknarry.com^
 ||rehinlesim.com^
 ||rehitini.digital^
 ||rehtrike.com^
@@ -123139,6 +123119,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||reports.koalametrics.com^
 ||reporttk.com^
 ||repost.us^
+||represent27.com^
 ||reproio.com^
 ||reprominhah.com^
 ||reprytiento.rest^
@@ -123290,6 +123271,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||retawin.com^
 ||retdaz.fun^
 ||retdpoddy.rest^
+||retellsveeps.com^
 ||retenueyeven.com^
 ||reth45dq.de^
 ||retharitus.com^
@@ -123660,6 +123642,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ricoecuvo.blog^
 ||riconbaula.store^
 ||ricopin.com^
+||ricwislh.in^
 ||riczqmzn.com^
 ||rid.rainbd.com^
 ||rid.waizbd.com^
@@ -123725,7 +123708,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||rikiqay.com^
 ||rikmodnelse.net^
 ||rikmomo.me^
-||rikshop.co^
 ||rikvip.bond^
 ||rilebemov.top^
 ||rilenews.com^
@@ -123902,8 +123884,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||riyanfashion.com^
 ||rizecas.com^
 ||rizihao.top^
-||riznacnik-hr.com^
-||riznacnik-hr.net^
 ||riznacnik.net^
 ||rizzcasinos.fr^
 ||rizzcasinoz.fr^
@@ -124050,6 +124030,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||rnvwzd0t9.com^
 ||rnvzqcnivr.com^
 ||rnymohjs.telemetry.connect.us-east-1.amazonaws.com^
+||rnzmwexic.com^
 ||ro-shade.top^
 ||ro.112.2o7.net^
 ||ro.adocean.pl^
@@ -124120,7 +124101,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||robloxlabs.com^
 ||robloxn.com^
 ||robloxr.com.es^
-||roblxploit.com^
 ||robo-center.com^
 ||robo-center.de^
 ||robocanvas.com^
@@ -124141,6 +124121,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||robustcandle.biz^
 ||robustlamp.com^
 ||robustloaf.com^
+||robustwillow.org^
 ||robuxz.com^
 ||roby-casinos.fr^
 ||robycasinofr.fr^
@@ -124982,6 +124963,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||rufqeni.shop^
 ||rufreechats.com^
 ||rufus.ltd^
+||rufus.tools^
 ||rugalnylon.com^
 ||rugbazaar.com.au^
 ||rugfrfji.win^
@@ -125106,6 +125088,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||rupatch.com^
 ||rupeesetnas.qpon^
 ||rupills.com^
+||rupiticduhr.cfd^
 ||rupor.info^
 ||ruptureheft.cfd^
 ||ruradura.com^
@@ -126617,6 +126600,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||safefin.org^
 ||safegraph.com^
 ||safehandling.com^
+||safehub.icu^
 ||safekai.club^
 ||safelaps24.shop^
 ||safelinkearn.com^
@@ -126641,6 +126625,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||safevideo.cc^
 ||safeview.ukr.net^
 ||safevisit.online^
+||safew-go.com.cn^
 ||safewarns.com^
 ||safewayus.com^
 ||saffffedk.com^
@@ -126687,6 +126672,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sailorapart.com^
 ||sailthru.cloud^
 ||saintjealous.com^
+||saintlytones.com^
 ||sainwertapr.com^
 ||saipsoan.net^
 ||saitef.cn^
@@ -128109,7 +128095,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||searedtoast.com^
 ||seargg.xyz^
 ||seaskydvd.com^
-||seaskylink.com^
 ||seaskypro.com^
 ||season6.online^
 ||seasonsbeauty.de^
@@ -128532,6 +128517,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sendori.com^
 ||sendpulse.com^
 ||sendpush.net^
+||sendralik.net^
 ||sendrasuomi.net^
 ||sendsay.ru^
 ||sendspace.pl^
@@ -128577,6 +128563,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sentry-api.x5.ru^
 ||sentry-cdn.com^
 ||sentry-cdn.top^
+||sentry-emp.x5.ru^
 ||sentry-lk.mos.ru^
 ||sentry-m.bcc.kz^
 ||sentry.011bq.app^
@@ -128751,6 +128738,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sentry.idwell.at^
 ||sentry.iiko.pro^
 ||sentry.iilab.ru^
+||sentry.ikcdn.ir^
 ||sentry.iknox.de^
 ||sentry.imem.app^
 ||sentry.ims.de^
@@ -128789,6 +128777,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sentry.klipy.co^
 ||sentry.klook.com^
 ||sentry.kmf.kz^
+||sentry.knx.org^
 ||sentry.kruu.com^
 ||sentry.ksd.lt^
 ||sentry.kstg.io^
@@ -128874,7 +128863,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sentry.p2b.com^
 ||sentry.panic.com^
 ||sentry.payda.ir^
-||sentry.payop.com^
 ||sentry.pecom.ru^
 ||sentry.pepita.io^
 ||sentry.phrm.tech^
@@ -128998,7 +128986,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sentry.wati.io^
 ||sentry.wb.ru^
 ||sentry.wbest.org^
-||sentry.webu.coop^
 ||sentry.weekly.pl^
 ||sentry.wegow.com^
 ||sentry.wexo.io^
@@ -130385,6 +130372,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sgtm.goussia.fr^
 ||sgtm.govola.com^
 ||sgtm.govx.com^
+||sgtm.gpc.ge^
 ||sgtm.gratis.com^
 ||sgtm.greenblu.it^
 ||sgtm.greenegg.ch^
@@ -130516,6 +130504,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sgtm.inseec.com^
 ||sgtm.insifr.com^
 ||sgtm.instilla.it^
+||sgtm.intermot.de^
 ||sgtm.interzum.de^
 ||sgtm.intraweb.it^
 ||sgtm.invita.dk^
@@ -131927,6 +131916,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||shipment30.top^
 ||shipminttracking.net^
 ||shiporama.com^
+||shippyida.click^
 ||shipsboats.com^
 ||shipsmotorw.xyz^
 ||shirem.com^
@@ -131984,6 +131974,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||shoofabhalu.com^
 ||shoofle.tv^
 ||shoolsnozzle.cfd^
+||shoomotairt.net^
 ||shoordaird.com^
 ||shootheave.com^
 ||shootwhy.com^
@@ -132343,7 +132334,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sicas.ikea.com^
 ||sicas.ikea.net^
 ||siccash.com^
-||sichonex-pro.com^
 ||sichorenki.com^
 ||sicilywring.com^
 ||sicksakey.com^
@@ -132401,6 +132391,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sigmaoffers.com^
 ||sigmarole.cyou^
 ||sigmasx.net^
+||sigmawizard.com^
 ||sigmob.cn^
 ||sigmob.com^
 ||sigmura.com^
@@ -132970,6 +132961,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sks.mrkhub.com^
 ||skse64.com^
 ||skt-asum.com^
+||skud518r.ru^
 ||skullmagnets.com^
 ||skullteeth.com^
 ||skunkedgryde.com^
@@ -138233,6 +138225,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sn0z9i4bax.com^
 ||snack-media.com^
 ||snackly.co^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snaglighter.com^
@@ -139248,7 +139241,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||spealsahh.qpon^
 ||spearad.video^
 ||speare.com^
-||spearme.today^
 ||speccy.pro^
 ||speccypro.com^
 ||specialberth.com^
@@ -139344,7 +139336,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||spiceacorn.com^
 ||spicegems.org^
 ||spicemuzzler.cfd^
-||spices-sale.com^
 ||spicevikings.com^
 ||spicy-effect.com^
 ||spicycopy.com^
@@ -139482,6 +139473,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||splashfailed.com^
 ||splask-analytics.jdn.gov.my^
 ||splask-analytics.mampu.gov.my^
+||spldcdn.net^
 ||spleennest.com^
 ||splendidates.com^
 ||splendidwave.com^
@@ -141710,6 +141702,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||ssgtm.semana.es^
 ||ssgtm.sokind.com^
 ||ssgtm.speakup.es^
+||ssgtm.speakup.it^
 ||ssgtm.sstg.co.za^
 ||ssgtm.stern.de^
 ||ssgtm.stileo.it^
@@ -142549,6 +142542,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sst.dbu.dk^
 ||sst.ddfevent.com^
 ||sst.ddma.nl^
+||sst.ddpaws.com^
 ||sst.ddw.nl^
 ||sst.de.doyoo.com^
 ||sst.dealer.com^
@@ -142560,6 +142554,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sst.deejo.com^
 ||sst.deejo.de^
 ||sst.deejo.fr^
+||sst.deens.nl^
 ||sst.deery.com.tr^
 ||sst.defhero.com^
 ||sst.degen.com^
@@ -144732,7 +144727,6 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||sst.toyota.dk^
 ||sst.toyota.es^
 ||sst.toyota.fr^
-||sst.toyota.gr^
 ||sst.toyota.hu^
 ||sst.toyota.it^
 ||sst.toyota.no^
@@ -145881,6 +145875,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||stat.okko.sport^
 ||stat.okko.tv^
 ||stat.op.hu^
+||stat.oper.ru^
 ||stat.optijus.hu^
 ||stat.ovh^
 ||stat.pchome.net^
@@ -146493,6 +146488,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||stats.khaos.icu^
 ||stats.kiwix.org^
 ||stats.klevu.com^
+||stats.klops.ru^
 ||stats.klyma.de^
 ||stats.knigy.ch^
 ||stats.kod.ru^
@@ -146514,6 +146510,8 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||stats.larmore.io^
 ||stats.layole.com^
 ||stats.lcp.be^
+||stats.leasy.dk^
+||stats.ledl.net^
 ||stats.paypal-metrics.com^
 ||stats.pixeldrain.com^
 ||stats.pixelegg.de^
@@ -147033,6 +147031,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||telemetry.iadauc.snowflakecomputing.com^
 ||telemetry.iadzpr.snowflakecomputing.com^
 ||telemetry.ibb-prod.istanbulsenin.kobil.com^
+||telemetry.icmobile.singlewire.com^
 ||telemetry.idura.app^
 ||telemetry.impalastudios.com^
 ||telemetry.in.sigmacomputing.com^
@@ -148467,6 +148466,7 @@ zorotv.com.ro#$#cookie-remover ts_animestream_cwpop; cookie-remover ts_animestre
 ||tracking.landauer.com^
 ||tracking.lanxess.com^
 ||tracking.laredoute.fr^
+||tracking.latagliatella.us^
 ||tracking.latinaladies.de^
 ||tracking.latzko-websoftware.de^
 ||tracking.laufwerk.it^
