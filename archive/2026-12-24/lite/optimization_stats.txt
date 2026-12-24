@@ -1,0 +1,8 @@
+Optimized at: 2026-12-24 15:03:44
+Target rules: 150,000
+Original rules: 469,148
+Allow rules: 5,922
+Block rules: 463,226
+Selected block rules: 144,078
+Final rules: 150,000
+Reduction ratio: 68.0%
