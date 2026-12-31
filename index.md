@@ -5,9 +5,9 @@
 - **精简版**: [latest/lite/merged_lite.txt](./latest/lite/merged_lite.txt)
 - **完整版**: [latest/full/merged_all.txt](./latest/full/merged_all.txt)
 
-## 今日生成 (2026-12-30)
+## 今日生成 (2026-12-31)
 
 | 版本 | 规则数 | 文件 |
 | --- | --- | --- |
-| 完整版 | 473149 | archive/2026-12-30/full/merged_all.txt |
-| 精简版 | 150000 | archive/2026-12-30/lite/merged_lite.txt |
+| 完整版 | 355878 | archive/2026-12-31/full/merged_all.txt |
+| 精简版 | 150000 | archive/2026-12-31/lite/merged_lite.txt |
