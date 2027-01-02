@@ -1,0 +1,10 @@
+Merged at: 2027-01-02 15:31:37
+Processed lines: 747,559
+Invalid/skipped lines: 959
+Duplicate rules: 273,367
+Local rules: 0
+Final unique rules: 473,233
+allow: 5812
+domain: 408750
+other: 58633
+regex: 38
